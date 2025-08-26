@@ -4,7 +4,12 @@
 Forecaster is a simple and interactive weather application built using HTML, CSS, and JavaScript. It lets users enter the name of any city and get the current weather information like temperature, humidity, and weather conditions — all fetched live from the OpenWeatherMap API.
 
 ---
-
+## problem
+-The problem is we have to add the api from OpenWeatherMap . 
+-I have removed the api . I'm keeping it empty because of security reasons.
+-Please add the api link from OpenWeatherMap.
+-
+---
 ## Features
 
 - Search weather by city name
