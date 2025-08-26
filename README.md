@@ -5,10 +5,11 @@ Forecaster is a simple and interactive weather application built using HTML, CSS
 
 ---
 ## problem
--The problem is we have to add the api from OpenWeatherMap . 
--I have removed the api . I'm keeping it empty because of security reasons.
--Please add the api link from OpenWeatherMap.
--
+
+
+The problem is we have to add the api from OpenWeatherMap . I have removed the api . I'm keeping it empty because of security reasons. Please add the api link from OpenWeatherMap.
+
+
 ---
 ## Features
 
